@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita Nasional 2023</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .berita {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            gap: 20px;
+        }
+
+        .berita img {
+            width: 200px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .berita-text {
+            flex: 1;
+        }
+
+        @media (max-width: 600px) {
+            .berita {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .berita img {
+                width: 100%;
+            }
+
+            .berita-text {
+                text-align: justify;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="Berita.html">Home</a></li>
+                <li><a href="nasional.html">Nasional</a></li>
+                <li><a href="Internasional.html">Internasional</a></li>
+                <li><a href="Ekonomi.html">Ekonomi</a></li>
+                <li><a href="Olahraga.html">Olahraga</a></li>
+                <li><a href="Teknologi.html">Teknologi</a></li>
+                <li><a href="Hiburan.html">Hiburan</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <header>
+        <h1>Berita Nasional 2023</h1>
+    </header>
+    <main>
+        <article class="berita">
+            <img src="pertumbuhan ekonomi.jpeg" alt="Ilustrasi pertumbuhan ekonomi">
+            <div class="berita-text">
+                <h2>Pertumbuhan Ekonomi Indonesia Meningkat di Tahun 2023</h2>
+                <p>Pada tahun 2023, Indonesia mencatatkan pertumbuhan ekonomi sebesar 5,2% meskipun tantangan global masih membayangi. Pemerintah fokus pada pembangunan infrastruktur, digitalisasi, serta pemberdayaan UMKM untuk mendorong pertumbuhan berkelanjutan.</p>
+            </div>
+        </article>
+
+        <article class="berita">
+            <img src="pemilu.jpeg" alt="Ilustrasi persiapan pemilu">
+            <div class="berita-text">
+                <h2>Pemilu Serentak 2024 Mulai Dipersiapkan</h2>
+                <p>Menjelang Pemilu 2024, berbagai persiapan dilakukan oleh Komisi Pemilihan Umum (KPU) pada tahun 2023. Sosialisasi, verifikasi partai politik, dan uji coba sistem e-voting menjadi sorotan utama dalam rangka menyukseskan pesta demokrasi mendatang.</p>
+            </div>
+        </article>
+
+        <article class="berita">
+            <img src="bencana gempa bumi.jpeg" alt="Ilustrasi bencana alam">
+            <div class="berita-text">
+                <h2>Bencana Alam dan Tanggap Darurat</h2>
+                <p>Beberapa wilayah di Indonesia mengalami bencana seperti banjir dan tanah longsor sepanjang tahun 2023. Pemerintah dan relawan terus bekerja sama dalam penanggulangan bencana serta memberikan bantuan bagi para korban.</p>
+            </div>
+        </article>
+    </main>
+</html>
